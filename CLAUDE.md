@@ -186,3 +186,36 @@ python check_data.py
 # Scrape fresh ratings from sports-reference.com:
 # Open extract_ratings.js in browser DevTools console
 ```
+
+---
+
+## Era-aware data layout (as of Phase B.1)
+
+The game loads team and player data from era-scoped folders:
+
+    data/eras/{activeEra}/data.json
+
+The active era is resolved by `era_loader.js` using this order:
+  1. `localStorage['settings:activeEra']` if set and valid
+  2. `data/current.json` → `activeEra`
+  3. Hardcoded fallback: `"2025-26"`
+
+`data/current.json` also lists `availableEras` for UI use.
+
+### Loader script status
+
+Loader scripts (in project root and `import/`) have NOT been
+updated for era-awareness. They still read from and write to
+`data/data.json`. To promote loader output to an era, manually
+copy:
+
+    cp data/data.json data/eras/{targetEra}/data.json
+
+`data/data.json` is now a staging file with no other purpose.
+The game does not read it.
+
+### TODO: Phase B.4
+
+Update loader scripts to take an era parameter and write
+directly to `data/eras/{era}/data.json`. Until then, the
+manual-copy bridge above is the workflow.
