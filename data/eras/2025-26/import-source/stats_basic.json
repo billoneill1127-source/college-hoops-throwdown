@@ -1,0 +1,341 @@
+{
+  "akron": {
+    "team_fouls_per_game": 15.7
+  },
+  "alabama": {
+    "team_fouls_per_game": 18.5
+  },
+  "arizona": {
+    "team_fouls_per_game": 15.8
+  },
+  "arizona-state": {
+    "team_fouls_per_game": 17.2
+  },
+  "arkansas": {
+    "team_fouls_per_game": 16.7
+  },
+  "army": {
+    "team_fouls_per_game": 18.8
+  },
+  "auburn": {
+    "team_fouls_per_game": 17.1
+  },
+  "austin-peay": {
+    "team_fouls_per_game": 16.9
+  },
+  "baylor": {
+    "team_fouls_per_game": 16.2
+  },
+  "boston-college": {
+    "team_fouls_per_game": 16.8
+  },
+  "bradley": {
+    "team_fouls_per_game": 18.6
+  },
+  "butler": {
+    "team_fouls_per_game": 15.3
+  },
+  "byu": {
+    "team_fouls_per_game": 15.9
+  },
+  "california": {
+    "team_fouls_per_game": 18.5
+  },
+  "california-baptist": {
+    "team_fouls_per_game": 18.5
+  },
+  "cincinnati": {
+    "team_fouls_per_game": 16
+  },
+  "clemson": {
+    "team_fouls_per_game": 16.2
+  },
+  "colorado": {
+    "team_fouls_per_game": 17.5
+  },
+  "connecticut": {
+    "team_fouls_per_game": 18
+  },
+  "creighton": {
+    "team_fouls_per_game": 14.3
+  },
+  "dayton": {
+    "team_fouls_per_game": 16.7
+  },
+  "depaul": {
+    "team_fouls_per_game": 17.9
+  },
+  "detroit-mercy": {
+    "team_fouls_per_game": 19.4
+  },
+  "duke": {
+    "team_fouls_per_game": 15.5
+  },
+  "florida": {
+    "team_fouls_per_game": 17.7
+  },
+  "florida-state": {
+    "team_fouls_per_game": 18.3
+  },
+  "fordham": {
+    "team_fouls_per_game": 15.7
+  },
+  "georgetown": {
+    "team_fouls_per_game": 17.8
+  },
+  "georgia": {
+    "team_fouls_per_game": 16.9
+  },
+  "georgia-tech": {
+    "team_fouls_per_game": 18
+  },
+  "gonzaga": {
+    "team_fouls_per_game": 16.7
+  },
+  "hawaii": {
+    "team_fouls_per_game": 17.7
+  },
+  "high-point": {
+    "team_fouls_per_game": 18.5
+  },
+  "houston": {
+    "team_fouls_per_game": 17.9
+  },
+  "howard": {
+    "team_fouls_per_game": 19.1
+  },
+  "illinois": {
+    "team_fouls_per_game": 13.3
+  },
+  "illinois-chicago": {
+    "team_fouls_per_game": 16.7
+  },
+  "illinois-state": {
+    "team_fouls_per_game": 16.7
+  },
+  "indiana": {
+    "team_fouls_per_game": 18.3
+  },
+  "iowa": {
+    "team_fouls_per_game": 17.4
+  },
+  "iowa-state": {
+    "team_fouls_per_game": 16
+  },
+  "kansas": {
+    "team_fouls_per_game": 14.3
+  },
+  "kansas-state": {
+    "team_fouls_per_game": 19.2
+  },
+  "kentucky": {
+    "team_fouls_per_game": 18.4
+  },
+  "liberty": {
+    "team_fouls_per_game": 14.4
+  },
+  "louisville": {
+    "team_fouls_per_game": 18.5
+  },
+  "loyola-il": {
+    "team_fouls_per_game": 16.9
+  },
+  "loyola-marymount": {
+    "team_fouls_per_game": 17.8
+  },
+  "lsu": {
+    "team_fouls_per_game": 18.7
+  },
+  "marquette": {
+    "team_fouls_per_game": 17
+  },
+  "maryland": {
+    "team_fouls_per_game": 18
+  },
+  "miami-fl": {
+    "team_fouls_per_game": 15.5
+  },
+  "miami-oh": {
+    "team_fouls_per_game": 16.1
+  },
+  "michigan": {
+    "team_fouls_per_game": 15.4
+  },
+  "michigan-state": {
+    "team_fouls_per_game": 16
+  },
+  "minnesota": {
+    "team_fouls_per_game": 14.7
+  },
+  "mississippi": {
+    "team_fouls_per_game": 19.3
+  },
+  "mississippi-state": {
+    "team_fouls_per_game": 16.1
+  },
+  "mississippi-val": {
+    "team_fouls_per_game": 21.4
+  },
+  "missouri": {
+    "team_fouls_per_game": 17.7
+  },
+  "nc-state": {
+    "team_fouls_per_game": 18.3
+  },
+  "nebraska": {
+    "team_fouls_per_game": 14.3
+  },
+  "north-carolina": {
+    "team_fouls_per_game": 14.7
+  },
+  "northwestern": {
+    "team_fouls_per_game": 17.1
+  },
+  "notre-dame": {
+    "team_fouls_per_game": 17.9
+  },
+  "ohio-state": {
+    "team_fouls_per_game": 17.5
+  },
+  "oklahoma-state": {
+    "team_fouls_per_game": 16.9
+  },
+  "oregon": {
+    "team_fouls_per_game": 15.6
+  },
+  "oregon-state": {
+    "team_fouls_per_game": 17.8
+  },
+  "penn-state": {
+    "team_fouls_per_game": 15.5
+  },
+  "pennsylvania": {
+    "team_fouls_per_game": 16.8
+  },
+  "pepperdine": {
+    "team_fouls_per_game": 15.5
+  },
+  "pittsburgh": {
+    "team_fouls_per_game": 16.2
+  },
+  "princeton": {
+    "team_fouls_per_game": 16.5
+  },
+  "providence": {
+    "team_fouls_per_game": 18.4
+  },
+  "purdue": {
+    "team_fouls_per_game": 14.5
+  },
+  "rice": {
+    "team_fouls_per_game": 18.5
+  },
+  "richmond": {
+    "team_fouls_per_game": 17.9
+  },
+  "rutgers": {
+    "team_fouls_per_game": 16.6
+  },
+  "saint-louis": {
+    "team_fouls_per_game": 18.3
+  },
+  "saint-marys-ca": {
+    "team_fouls_per_game": 15.5
+  },
+  "santa-clara": {
+    "team_fouls_per_game": 19.5
+  },
+  "seton-hall": {
+    "team_fouls_per_game": 18.8
+  },
+  "smu": {
+    "team_fouls_per_game": 17
+  },
+  "south-carolina": {
+    "team_fouls_per_game": 17.6
+  },
+  "st-johns": {
+    "team_fouls_per_game": 17.2
+  },
+  "st-thomas-mn": {
+    "team_fouls_per_game": 15.7
+  },
+  "stanford": {
+    "team_fouls_per_game": 17.6
+  },
+  "syracuse": {
+    "team_fouls_per_game": 16.4
+  },
+  "tcu": {
+    "team_fouls_per_game": 16.3
+  },
+  "temple": {
+    "team_fouls_per_game": 17.3
+  },
+  "tennessee": {
+    "team_fouls_per_game": 17.9
+  },
+  "texas-am": {
+    "team_fouls_per_game": 19.3
+  },
+  "texas-tech": {
+    "team_fouls_per_game": 16.3
+  },
+  "tulane": {
+    "team_fouls_per_game": 17.7
+  },
+  "ucf": {
+    "team_fouls_per_game": 17.5
+  },
+  "ucla": {
+    "team_fouls_per_game": 17
+  },
+  "unlv": {
+    "team_fouls_per_game": 21.2
+  },
+  "usc": {
+    "team_fouls_per_game": 18.7
+  },
+  "utah": {
+    "team_fouls_per_game": 16.2
+  },
+  "vanderbilt": {
+    "team_fouls_per_game": 19
+  },
+  "villanova": {
+    "team_fouls_per_game": 16.2
+  },
+  "virginia": {
+    "team_fouls_per_game": 17.4
+  },
+  "virginia-commonwealth": {
+    "team_fouls_per_game": 17.2
+  },
+  "virginia-tech": {
+    "team_fouls_per_game": 17.1
+  },
+  "wake-forest": {
+    "team_fouls_per_game": 18.5
+  },
+  "washington": {
+    "team_fouls_per_game": 16.9
+  },
+  "west-virginia": {
+    "team_fouls_per_game": 15.4
+  },
+  "wichita-state": {
+    "team_fouls_per_game": 17.3
+  },
+  "wisconsin": {
+    "team_fouls_per_game": 17
+  },
+  "wyoming": {
+    "team_fouls_per_game": 20.9
+  },
+  "xavier": {
+    "team_fouls_per_game": 17.5
+  },
+  "yale": {
+    "team_fouls_per_game": 15.6
+  }
+}

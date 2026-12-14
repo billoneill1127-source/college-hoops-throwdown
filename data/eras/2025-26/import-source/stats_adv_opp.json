@@ -1,0 +1,341 @@
+{
+  "akron": {
+    "defensive_rebound_pct": 0.707
+  },
+  "alabama": {
+    "defensive_rebound_pct": 0.672
+  },
+  "arizona": {
+    "defensive_rebound_pct": 0.732
+  },
+  "arizona-state": {
+    "defensive_rebound_pct": 0.651
+  },
+  "arkansas": {
+    "defensive_rebound_pct": 0.691
+  },
+  "army": {
+    "defensive_rebound_pct": 0.727
+  },
+  "auburn": {
+    "defensive_rebound_pct": 0.69
+  },
+  "austin-peay": {
+    "defensive_rebound_pct": 0.711
+  },
+  "baylor": {
+    "defensive_rebound_pct": 0.685
+  },
+  "boston-college": {
+    "defensive_rebound_pct": 0.714
+  },
+  "bradley": {
+    "defensive_rebound_pct": 0.722
+  },
+  "butler": {
+    "defensive_rebound_pct": 0.7
+  },
+  "byu": {
+    "defensive_rebound_pct": 0.704
+  },
+  "california": {
+    "defensive_rebound_pct": 0.697
+  },
+  "california-baptist": {
+    "defensive_rebound_pct": 0.728
+  },
+  "cincinnati": {
+    "defensive_rebound_pct": 0.727
+  },
+  "clemson": {
+    "defensive_rebound_pct": 0.737
+  },
+  "colorado": {
+    "defensive_rebound_pct": 0.702
+  },
+  "connecticut": {
+    "defensive_rebound_pct": 0.714
+  },
+  "creighton": {
+    "defensive_rebound_pct": 0.703
+  },
+  "dayton": {
+    "defensive_rebound_pct": 0.712
+  },
+  "depaul": {
+    "defensive_rebound_pct": 0.689
+  },
+  "detroit-mercy": {
+    "defensive_rebound_pct": 0.7
+  },
+  "duke": {
+    "defensive_rebound_pct": 0.748
+  },
+  "florida": {
+    "defensive_rebound_pct": 0.752
+  },
+  "florida-state": {
+    "defensive_rebound_pct": 0.659
+  },
+  "fordham": {
+    "defensive_rebound_pct": 0.749
+  },
+  "georgetown": {
+    "defensive_rebound_pct": 0.685
+  },
+  "georgia": {
+    "defensive_rebound_pct": 0.651
+  },
+  "georgia-tech": {
+    "defensive_rebound_pct": 0.693
+  },
+  "gonzaga": {
+    "defensive_rebound_pct": 0.743
+  },
+  "hawaii": {
+    "defensive_rebound_pct": 0.744
+  },
+  "high-point": {
+    "defensive_rebound_pct": 0.701
+  },
+  "houston": {
+    "defensive_rebound_pct": 0.697
+  },
+  "howard": {
+    "defensive_rebound_pct": 0.698
+  },
+  "illinois": {
+    "defensive_rebound_pct": 0.732
+  },
+  "illinois-chicago": {
+    "defensive_rebound_pct": 0.689
+  },
+  "illinois-state": {
+    "defensive_rebound_pct": 0.746
+  },
+  "indiana": {
+    "defensive_rebound_pct": 0.707
+  },
+  "iowa": {
+    "defensive_rebound_pct": 0.708
+  },
+  "iowa-state": {
+    "defensive_rebound_pct": 0.714
+  },
+  "kansas": {
+    "defensive_rebound_pct": 0.701
+  },
+  "kansas-state": {
+    "defensive_rebound_pct": 0.661
+  },
+  "kentucky": {
+    "defensive_rebound_pct": 0.7
+  },
+  "liberty": {
+    "defensive_rebound_pct": 0.693
+  },
+  "louisville": {
+    "defensive_rebound_pct": 0.725
+  },
+  "loyola-il": {
+    "defensive_rebound_pct": 0.703
+  },
+  "loyola-marymount": {
+    "defensive_rebound_pct": 0.689
+  },
+  "lsu": {
+    "defensive_rebound_pct": 0.683
+  },
+  "marquette": {
+    "defensive_rebound_pct": 0.653
+  },
+  "maryland": {
+    "defensive_rebound_pct": 0.709
+  },
+  "miami-fl": {
+    "defensive_rebound_pct": 0.741
+  },
+  "miami-oh": {
+    "defensive_rebound_pct": 0.717
+  },
+  "michigan": {
+    "defensive_rebound_pct": 0.727
+  },
+  "michigan-state": {
+    "defensive_rebound_pct": 0.776
+  },
+  "minnesota": {
+    "defensive_rebound_pct": 0.702
+  },
+  "mississippi": {
+    "defensive_rebound_pct": 0.674
+  },
+  "mississippi-state": {
+    "defensive_rebound_pct": 0.693
+  },
+  "mississippi-val": {
+    "defensive_rebound_pct": 0.65
+  },
+  "missouri": {
+    "defensive_rebound_pct": 0.683
+  },
+  "nc-state": {
+    "defensive_rebound_pct": 0.695
+  },
+  "nebraska": {
+    "defensive_rebound_pct": 0.726
+  },
+  "north-carolina": {
+    "defensive_rebound_pct": 0.722
+  },
+  "northwestern": {
+    "defensive_rebound_pct": 0.653
+  },
+  "notre-dame": {
+    "defensive_rebound_pct": 0.733
+  },
+  "ohio-state": {
+    "defensive_rebound_pct": 0.7
+  },
+  "oklahoma-state": {
+    "defensive_rebound_pct": 0.696
+  },
+  "oregon": {
+    "defensive_rebound_pct": 0.677
+  },
+  "oregon-state": {
+    "defensive_rebound_pct": 0.679
+  },
+  "penn-state": {
+    "defensive_rebound_pct": 0.689
+  },
+  "pennsylvania": {
+    "defensive_rebound_pct": 0.691
+  },
+  "pepperdine": {
+    "defensive_rebound_pct": 0.665
+  },
+  "pittsburgh": {
+    "defensive_rebound_pct": 0.719
+  },
+  "princeton": {
+    "defensive_rebound_pct": 0.719
+  },
+  "providence": {
+    "defensive_rebound_pct": 0.692
+  },
+  "purdue": {
+    "defensive_rebound_pct": 0.729
+  },
+  "rice": {
+    "defensive_rebound_pct": 0.668
+  },
+  "richmond": {
+    "defensive_rebound_pct": 0.696
+  },
+  "rutgers": {
+    "defensive_rebound_pct": 0.669
+  },
+  "saint-louis": {
+    "defensive_rebound_pct": 0.733
+  },
+  "saint-marys-ca": {
+    "defensive_rebound_pct": 0.762
+  },
+  "santa-clara": {
+    "defensive_rebound_pct": 0.682
+  },
+  "seton-hall": {
+    "defensive_rebound_pct": 0.681
+  },
+  "smu": {
+    "defensive_rebound_pct": 0.684
+  },
+  "south-carolina": {
+    "defensive_rebound_pct": 0.679
+  },
+  "st-johns": {
+    "defensive_rebound_pct": 0.701
+  },
+  "st-thomas-mn": {
+    "defensive_rebound_pct": 0.741
+  },
+  "stanford": {
+    "defensive_rebound_pct": 0.699
+  },
+  "syracuse": {
+    "defensive_rebound_pct": 0.664
+  },
+  "tcu": {
+    "defensive_rebound_pct": 0.709
+  },
+  "temple": {
+    "defensive_rebound_pct": 0.703
+  },
+  "tennessee": {
+    "defensive_rebound_pct": 0.722
+  },
+  "texas-am": {
+    "defensive_rebound_pct": 0.67
+  },
+  "texas-tech": {
+    "defensive_rebound_pct": 0.694
+  },
+  "tulane": {
+    "defensive_rebound_pct": 0.646
+  },
+  "ucf": {
+    "defensive_rebound_pct": 0.712
+  },
+  "ucla": {
+    "defensive_rebound_pct": 0.667
+  },
+  "unlv": {
+    "defensive_rebound_pct": 0.682
+  },
+  "usc": {
+    "defensive_rebound_pct": 0.685
+  },
+  "utah": {
+    "defensive_rebound_pct": 0.684
+  },
+  "vanderbilt": {
+    "defensive_rebound_pct": 0.685
+  },
+  "villanova": {
+    "defensive_rebound_pct": 0.682
+  },
+  "virginia": {
+    "defensive_rebound_pct": 0.708
+  },
+  "virginia-commonwealth": {
+    "defensive_rebound_pct": 0.7
+  },
+  "virginia-tech": {
+    "defensive_rebound_pct": 0.674
+  },
+  "wake-forest": {
+    "defensive_rebound_pct": 0.67
+  },
+  "washington": {
+    "defensive_rebound_pct": 0.715
+  },
+  "west-virginia": {
+    "defensive_rebound_pct": 0.71
+  },
+  "wichita-state": {
+    "defensive_rebound_pct": 0.712
+  },
+  "wisconsin": {
+    "defensive_rebound_pct": 0.718
+  },
+  "wyoming": {
+    "defensive_rebound_pct": 0.721
+  },
+  "xavier": {
+    "defensive_rebound_pct": 0.705
+  },
+  "yale": {
+    "defensive_rebound_pct": 0.709
+  }
+}

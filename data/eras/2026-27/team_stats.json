@@ -1,0 +1,906 @@
+{
+  "akron": {
+    "team_fouls_per_game": 15.7,
+    "possessions_per_game": 71.6,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.34,
+    "defensive_rebound_pct": 0.707,
+    "ft_rate": 0.211
+  },
+  "alabama": {
+    "team_fouls_per_game": 18.5,
+    "possessions_per_game": 74.2,
+    "assist_rate": 0.54,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.672,
+    "ft_rate": 0.276
+  },
+  "arizona": {
+    "team_fouls_per_game": 15.8,
+    "possessions_per_game": 71.4,
+    "assist_rate": 0.54,
+    "offensive_rebound_pct": 0.38,
+    "defensive_rebound_pct": 0.732,
+    "ft_rate": 0.323
+  },
+  "arizona-state": {
+    "team_fouls_per_game": 17.2,
+    "possessions_per_game": 70.6,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.651,
+    "ft_rate": 0.298
+  },
+  "arkansas": {
+    "team_fouls_per_game": 16.7,
+    "possessions_per_game": 72.8,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.691,
+    "ft_rate": 0.27
+  },
+  "army": {
+    "team_fouls_per_game": 18.8,
+    "possessions_per_game": 67.6,
+    "assist_rate": 0.6,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.727,
+    "ft_rate": 0.183
+  },
+  "auburn": {
+    "team_fouls_per_game": 17.1,
+    "possessions_per_game": 69,
+    "assist_rate": 0.48,
+    "offensive_rebound_pct": 0.37,
+    "defensive_rebound_pct": 0.69,
+    "ft_rate": 0.321
+  },
+  "austin-peay": {
+    "team_fouls_per_game": 16.9,
+    "possessions_per_game": 71,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.711,
+    "ft_rate": 0.28
+  },
+  "baylor": {
+    "team_fouls_per_game": 16.2,
+    "possessions_per_game": 69.7,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.37,
+    "defensive_rebound_pct": 0.685,
+    "ft_rate": 0.252
+  },
+  "boston-college": {
+    "team_fouls_per_game": 16.8,
+    "possessions_per_game": 66.4,
+    "assist_rate": 0.47,
+    "offensive_rebound_pct": 0.28,
+    "defensive_rebound_pct": 0.714,
+    "ft_rate": 0.212
+  },
+  "bradley": {
+    "team_fouls_per_game": 18.6,
+    "possessions_per_game": 67.7,
+    "assist_rate": 0.51,
+    "offensive_rebound_pct": 0.28,
+    "defensive_rebound_pct": 0.722,
+    "ft_rate": 0.269
+  },
+  "butler": {
+    "team_fouls_per_game": 15.3,
+    "possessions_per_game": 70,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.7,
+    "ft_rate": 0.303
+  },
+  "byu": {
+    "team_fouls_per_game": 15.9,
+    "possessions_per_game": 70.4,
+    "assist_rate": 0.45,
+    "offensive_rebound_pct": 0.34,
+    "defensive_rebound_pct": 0.704,
+    "ft_rate": 0.257
+  },
+  "california": {
+    "team_fouls_per_game": 18.5,
+    "possessions_per_game": 69.4,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.697,
+    "ft_rate": 0.284
+  },
+  "california-baptist": {
+    "team_fouls_per_game": 18.5,
+    "possessions_per_game": 67.5,
+    "assist_rate": 0.4,
+    "offensive_rebound_pct": 0.38,
+    "defensive_rebound_pct": 0.728,
+    "ft_rate": 0.256
+  },
+  "cincinnati": {
+    "team_fouls_per_game": 16,
+    "possessions_per_game": 69.2,
+    "assist_rate": 0.64,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.727,
+    "ft_rate": 0.2
+  },
+  "clemson": {
+    "team_fouls_per_game": 16.2,
+    "possessions_per_game": 65.1,
+    "assist_rate": 0.5,
+    "offensive_rebound_pct": 0.28,
+    "defensive_rebound_pct": 0.737,
+    "ft_rate": 0.266
+  },
+  "colorado": {
+    "team_fouls_per_game": 17.5,
+    "possessions_per_game": 70.2,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.29,
+    "defensive_rebound_pct": 0.702,
+    "ft_rate": 0.279
+  },
+  "connecticut": {
+    "team_fouls_per_game": 18,
+    "possessions_per_game": 65.7,
+    "assist_rate": 0.65,
+    "offensive_rebound_pct": 0.36,
+    "defensive_rebound_pct": 0.714,
+    "ft_rate": 0.216
+  },
+  "creighton": {
+    "team_fouls_per_game": 14.3,
+    "possessions_per_game": 68.6,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.703,
+    "ft_rate": 0.216
+  },
+  "dayton": {
+    "team_fouls_per_game": 16.7,
+    "possessions_per_game": 67.6,
+    "assist_rate": 0.59,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.712,
+    "ft_rate": 0.348
+  },
+  "depaul": {
+    "team_fouls_per_game": 17.9,
+    "possessions_per_game": 67.7,
+    "assist_rate": 0.61,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.689,
+    "ft_rate": 0.244
+  },
+  "detroit-mercy": {
+    "team_fouls_per_game": 19.4,
+    "possessions_per_game": 70,
+    "assist_rate": 0.48,
+    "offensive_rebound_pct": 0.34,
+    "defensive_rebound_pct": 0.7,
+    "ft_rate": 0.266
+  },
+  "duke": {
+    "team_fouls_per_game": 15.5,
+    "possessions_per_game": 66.8,
+    "assist_rate": 0.59,
+    "offensive_rebound_pct": 0.38,
+    "defensive_rebound_pct": 0.748,
+    "ft_rate": 0.278
+  },
+  "florida": {
+    "team_fouls_per_game": 17.7,
+    "possessions_per_game": 72,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.43,
+    "defensive_rebound_pct": 0.752,
+    "ft_rate": 0.278
+  },
+  "florida-state": {
+    "team_fouls_per_game": 18.3,
+    "possessions_per_game": 71.8,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.659,
+    "ft_rate": 0.247
+  },
+  "fordham": {
+    "team_fouls_per_game": 15.7,
+    "possessions_per_game": 65.7,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.749,
+    "ft_rate": 0.179
+  },
+  "georgetown": {
+    "team_fouls_per_game": 17.8,
+    "possessions_per_game": 67,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.33,
+    "defensive_rebound_pct": 0.685,
+    "ft_rate": 0.276
+  },
+  "georgia": {
+    "team_fouls_per_game": 16.9,
+    "possessions_per_game": 73.6,
+    "assist_rate": 0.48,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.651,
+    "ft_rate": 0.277
+  },
+  "georgia-tech": {
+    "team_fouls_per_game": 18,
+    "possessions_per_game": 71.6,
+    "assist_rate": 0.6,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.693,
+    "ft_rate": 0.237
+  },
+  "gonzaga": {
+    "team_fouls_per_game": 16.7,
+    "possessions_per_game": 70.2,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.743,
+    "ft_rate": 0.219
+  },
+  "hawaii": {
+    "team_fouls_per_game": 17.7,
+    "possessions_per_game": 72.2,
+    "assist_rate": 0.51,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.744,
+    "ft_rate": 0.309
+  },
+  "high-point": {
+    "team_fouls_per_game": 18.5,
+    "possessions_per_game": 71.9,
+    "assist_rate": 0.54,
+    "offensive_rebound_pct": 0.33,
+    "defensive_rebound_pct": 0.701,
+    "ft_rate": 0.308
+  },
+  "houston": {
+    "team_fouls_per_game": 17.9,
+    "possessions_per_game": 64.8,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.36,
+    "defensive_rebound_pct": 0.697,
+    "ft_rate": 0.203
+  },
+  "howard": {
+    "team_fouls_per_game": 19.1,
+    "possessions_per_game": 69.9,
+    "assist_rate": 0.62,
+    "offensive_rebound_pct": 0.36,
+    "defensive_rebound_pct": 0.698,
+    "ft_rate": 0.323
+  },
+  "illinois": {
+    "team_fouls_per_game": 13.3,
+    "possessions_per_game": 65.7,
+    "assist_rate": 0.5,
+    "offensive_rebound_pct": 0.39,
+    "defensive_rebound_pct": 0.732,
+    "ft_rate": 0.259
+  },
+  "illinois-chicago": {
+    "team_fouls_per_game": 16.7,
+    "possessions_per_game": 67.3,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.37,
+    "defensive_rebound_pct": 0.689,
+    "ft_rate": 0.263
+  },
+  "illinois-state": {
+    "team_fouls_per_game": 16.7,
+    "possessions_per_game": 67.3,
+    "assist_rate": 0.51,
+    "offensive_rebound_pct": 0.29,
+    "defensive_rebound_pct": 0.746,
+    "ft_rate": 0.22
+  },
+  "indiana": {
+    "team_fouls_per_game": 18.3,
+    "possessions_per_game": 66.6,
+    "assist_rate": 0.63,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.707,
+    "ft_rate": 0.273
+  },
+  "iowa": {
+    "team_fouls_per_game": 17.4,
+    "possessions_per_game": 62.8,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.708,
+    "ft_rate": 0.27
+  },
+  "iowa-state": {
+    "team_fouls_per_game": 16,
+    "possessions_per_game": 68.5,
+    "assist_rate": 0.59,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.714,
+    "ft_rate": 0.233
+  },
+  "kansas": {
+    "team_fouls_per_game": 14.3,
+    "possessions_per_game": 68.3,
+    "assist_rate": 0.52,
+    "offensive_rebound_pct": 0.29,
+    "defensive_rebound_pct": 0.701,
+    "ft_rate": 0.247
+  },
+  "kansas-state": {
+    "team_fouls_per_game": 19.2,
+    "possessions_per_game": 73.8,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.29,
+    "defensive_rebound_pct": 0.661,
+    "ft_rate": 0.191
+  },
+  "kentucky": {
+    "team_fouls_per_game": 18.4,
+    "possessions_per_game": 69.7,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.33,
+    "defensive_rebound_pct": 0.7,
+    "ft_rate": 0.272
+  },
+  "liberty": {
+    "team_fouls_per_game": 14.4,
+    "possessions_per_game": 64.8,
+    "assist_rate": 0.62,
+    "offensive_rebound_pct": 0.2,
+    "defensive_rebound_pct": 0.693,
+    "ft_rate": 0.22
+  },
+  "louisville": {
+    "team_fouls_per_game": 18.5,
+    "possessions_per_game": 71,
+    "assist_rate": 0.6,
+    "offensive_rebound_pct": 0.33,
+    "defensive_rebound_pct": 0.725,
+    "ft_rate": 0.252
+  },
+  "loyola-il": {
+    "team_fouls_per_game": 16.9,
+    "possessions_per_game": 65.9,
+    "assist_rate": 0.61,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.703,
+    "ft_rate": 0.234
+  },
+  "loyola-marymount": {
+    "team_fouls_per_game": 17.8,
+    "possessions_per_game": 68.6,
+    "assist_rate": 0.49,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.689,
+    "ft_rate": 0.22
+  },
+  "lsu": {
+    "team_fouls_per_game": 18.7,
+    "possessions_per_game": 68.6,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.33,
+    "defensive_rebound_pct": 0.683,
+    "ft_rate": 0.313
+  },
+  "marquette": {
+    "team_fouls_per_game": 17,
+    "possessions_per_game": 70.1,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.653,
+    "ft_rate": 0.221
+  },
+  "maryland": {
+    "team_fouls_per_game": 18,
+    "possessions_per_game": 66.7,
+    "assist_rate": 0.45,
+    "offensive_rebound_pct": 0.34,
+    "defensive_rebound_pct": 0.709,
+    "ft_rate": 0.263
+  },
+  "miami-fl": {
+    "team_fouls_per_game": 15.5,
+    "possessions_per_game": 69.2,
+    "assist_rate": 0.54,
+    "offensive_rebound_pct": 0.37,
+    "defensive_rebound_pct": 0.741,
+    "ft_rate": 0.254
+  },
+  "miami-oh": {
+    "team_fouls_per_game": 16.1,
+    "possessions_per_game": 71.7,
+    "assist_rate": 0.52,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.717,
+    "ft_rate": 0.292
+  },
+  "michigan": {
+    "team_fouls_per_game": 15.4,
+    "possessions_per_game": 71.4,
+    "assist_rate": 0.61,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.727,
+    "ft_rate": 0.284
+  },
+  "michigan-state": {
+    "team_fouls_per_game": 16,
+    "possessions_per_game": 66.8,
+    "assist_rate": 0.68,
+    "offensive_rebound_pct": 0.38,
+    "defensive_rebound_pct": 0.776,
+    "ft_rate": 0.274
+  },
+  "minnesota": {
+    "team_fouls_per_game": 14.7,
+    "possessions_per_game": 62.9,
+    "assist_rate": 0.71,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.702,
+    "ft_rate": 0.248
+  },
+  "mississippi": {
+    "team_fouls_per_game": 19.3,
+    "possessions_per_game": 68.3,
+    "assist_rate": 0.5,
+    "offensive_rebound_pct": 0.28,
+    "defensive_rebound_pct": 0.674,
+    "ft_rate": 0.247
+  },
+  "mississippi-state": {
+    "team_fouls_per_game": 16.1,
+    "possessions_per_game": 71.5,
+    "assist_rate": 0.45,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.693,
+    "ft_rate": 0.202
+  },
+  "mississippi-val": {
+    "team_fouls_per_game": 21.4,
+    "possessions_per_game": 70,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.65,
+    "ft_rate": 0.241
+  },
+  "missouri": {
+    "team_fouls_per_game": 17.7,
+    "possessions_per_game": 68.3,
+    "assist_rate": 0.51,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.683,
+    "ft_rate": 0.291
+  },
+  "nc-state": {
+    "team_fouls_per_game": 18.3,
+    "possessions_per_game": 69.5,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.28,
+    "defensive_rebound_pct": 0.695,
+    "ft_rate": 0.269
+  },
+  "nebraska": {
+    "team_fouls_per_game": 14.3,
+    "possessions_per_game": 66.8,
+    "assist_rate": 0.66,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.726,
+    "ft_rate": 0.198
+  },
+  "north-carolina": {
+    "team_fouls_per_game": 14.7,
+    "possessions_per_game": 68.8,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.722,
+    "ft_rate": 0.253
+  },
+  "northwestern": {
+    "team_fouls_per_game": 17.1,
+    "possessions_per_game": 65.3,
+    "assist_rate": 0.66,
+    "offensive_rebound_pct": 0.28,
+    "defensive_rebound_pct": 0.653,
+    "ft_rate": 0.255
+  },
+  "notre-dame": {
+    "team_fouls_per_game": 17.9,
+    "possessions_per_game": 66.7,
+    "assist_rate": 0.47,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.733,
+    "ft_rate": 0.237
+  },
+  "ohio-state": {
+    "team_fouls_per_game": 17.5,
+    "possessions_per_game": 66.4,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.7,
+    "ft_rate": 0.289
+  },
+  "oklahoma-state": {
+    "team_fouls_per_game": 16.9,
+    "possessions_per_game": 74,
+    "assist_rate": 0.5,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.696,
+    "ft_rate": 0.294
+  },
+  "oregon": {
+    "team_fouls_per_game": 15.6,
+    "possessions_per_game": 66.5,
+    "assist_rate": 0.59,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.677,
+    "ft_rate": 0.255
+  },
+  "oregon-state": {
+    "team_fouls_per_game": 17.8,
+    "possessions_per_game": 66.2,
+    "assist_rate": 0.61,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.679,
+    "ft_rate": 0.333
+  },
+  "penn-state": {
+    "team_fouls_per_game": 15.5,
+    "possessions_per_game": 67.5,
+    "assist_rate": 0.48,
+    "offensive_rebound_pct": 0.26,
+    "defensive_rebound_pct": 0.689,
+    "ft_rate": 0.253
+  },
+  "pennsylvania": {
+    "team_fouls_per_game": 16.8,
+    "possessions_per_game": 69.3,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.691,
+    "ft_rate": 0.245
+  },
+  "pepperdine": {
+    "team_fouls_per_game": 15.5,
+    "possessions_per_game": 69.5,
+    "assist_rate": 0.56,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.665,
+    "ft_rate": 0.248
+  },
+  "pittsburgh": {
+    "team_fouls_per_game": 16.2,
+    "possessions_per_game": 64.5,
+    "assist_rate": 0.52,
+    "offensive_rebound_pct": 0.34,
+    "defensive_rebound_pct": 0.719,
+    "ft_rate": 0.205
+  },
+  "princeton": {
+    "team_fouls_per_game": 16.5,
+    "possessions_per_game": 64.7,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.28,
+    "defensive_rebound_pct": 0.719,
+    "ft_rate": 0.257
+  },
+  "providence": {
+    "team_fouls_per_game": 18.4,
+    "possessions_per_game": 72.3,
+    "assist_rate": 0.48,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.692,
+    "ft_rate": 0.278
+  },
+  "purdue": {
+    "team_fouls_per_game": 14.5,
+    "possessions_per_game": 65.2,
+    "assist_rate": 0.66,
+    "offensive_rebound_pct": 0.36,
+    "defensive_rebound_pct": 0.729,
+    "ft_rate": 0.213
+  },
+  "rice": {
+    "team_fouls_per_game": 18.5,
+    "possessions_per_game": 67.2,
+    "assist_rate": 0.48,
+    "offensive_rebound_pct": 0.36,
+    "defensive_rebound_pct": 0.668,
+    "ft_rate": 0.233
+  },
+  "richmond": {
+    "team_fouls_per_game": 17.9,
+    "possessions_per_game": 68.6,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.25,
+    "defensive_rebound_pct": 0.696,
+    "ft_rate": 0.276
+  },
+  "rutgers": {
+    "team_fouls_per_game": 16.6,
+    "possessions_per_game": 66.7,
+    "assist_rate": 0.5,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.669,
+    "ft_rate": 0.269
+  },
+  "saint-louis": {
+    "team_fouls_per_game": 18.3,
+    "possessions_per_game": 72.2,
+    "assist_rate": 0.6,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.733,
+    "ft_rate": 0.246
+  },
+  "saint-marys-ca": {
+    "team_fouls_per_game": 15.5,
+    "possessions_per_game": 66.3,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.38,
+    "defensive_rebound_pct": 0.762,
+    "ft_rate": 0.286
+  },
+  "santa-clara": {
+    "team_fouls_per_game": 19.5,
+    "possessions_per_game": 69.6,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.36,
+    "defensive_rebound_pct": 0.682,
+    "ft_rate": 0.185
+  },
+  "seton-hall": {
+    "team_fouls_per_game": 18.8,
+    "possessions_per_game": 66.5,
+    "assist_rate": 0.52,
+    "offensive_rebound_pct": 0.36,
+    "defensive_rebound_pct": 0.681,
+    "ft_rate": 0.255
+  },
+  "smu": {
+    "team_fouls_per_game": 17,
+    "possessions_per_game": 70.6,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.684,
+    "ft_rate": 0.226
+  },
+  "south-carolina": {
+    "team_fouls_per_game": 17.6,
+    "possessions_per_game": 68,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.679,
+    "ft_rate": 0.287
+  },
+  "st-johns": {
+    "team_fouls_per_game": 17.2,
+    "possessions_per_game": 70.6,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.701,
+    "ft_rate": 0.29
+  },
+  "st-thomas-mn": {
+    "team_fouls_per_game": 15.7,
+    "possessions_per_game": 70,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.23,
+    "defensive_rebound_pct": 0.741,
+    "ft_rate": 0.233
+  },
+  "stanford": {
+    "team_fouls_per_game": 17.6,
+    "possessions_per_game": 67.9,
+    "assist_rate": 0.46,
+    "offensive_rebound_pct": 0.33,
+    "defensive_rebound_pct": 0.699,
+    "ft_rate": 0.26
+  },
+  "syracuse": {
+    "team_fouls_per_game": 16.4,
+    "possessions_per_game": 67.8,
+    "assist_rate": 0.47,
+    "offensive_rebound_pct": 0.29,
+    "defensive_rebound_pct": 0.664,
+    "ft_rate": 0.228
+  },
+  "tcu": {
+    "team_fouls_per_game": 16.3,
+    "possessions_per_game": 69.4,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.34,
+    "defensive_rebound_pct": 0.709,
+    "ft_rate": 0.264
+  },
+  "temple": {
+    "team_fouls_per_game": 17.3,
+    "possessions_per_game": 65.6,
+    "assist_rate": 0.49,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.703,
+    "ft_rate": 0.305
+  },
+  "tennessee": {
+    "team_fouls_per_game": 17.9,
+    "possessions_per_game": 67.4,
+    "assist_rate": 0.6,
+    "offensive_rebound_pct": 0.45,
+    "defensive_rebound_pct": 0.722,
+    "ft_rate": 0.259
+  },
+  "texas-am": {
+    "team_fouls_per_game": 19.3,
+    "possessions_per_game": 72,
+    "assist_rate": 0.61,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.67,
+    "ft_rate": 0.273
+  },
+  "texas-tech": {
+    "team_fouls_per_game": 16.3,
+    "possessions_per_game": 67.9,
+    "assist_rate": 0.55,
+    "offensive_rebound_pct": 0.33,
+    "defensive_rebound_pct": 0.694,
+    "ft_rate": 0.198
+  },
+  "tulane": {
+    "team_fouls_per_game": 17.7,
+    "possessions_per_game": 68.2,
+    "assist_rate": 0.56,
+    "offensive_rebound_pct": 0.23,
+    "defensive_rebound_pct": 0.646,
+    "ft_rate": 0.332
+  },
+  "ucf": {
+    "team_fouls_per_game": 17.5,
+    "possessions_per_game": 70.6,
+    "assist_rate": 0.54,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.712,
+    "ft_rate": 0.223
+  },
+  "ucla": {
+    "team_fouls_per_game": 17,
+    "possessions_per_game": 65.8,
+    "assist_rate": 0.59,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.667,
+    "ft_rate": 0.252
+  },
+  "unlv": {
+    "team_fouls_per_game": 21.2,
+    "possessions_per_game": 70.6,
+    "assist_rate": 0.51,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.682,
+    "ft_rate": 0.271
+  },
+  "usc": {
+    "team_fouls_per_game": 18.7,
+    "possessions_per_game": 71,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.33,
+    "defensive_rebound_pct": 0.685,
+    "ft_rate": 0.319
+  },
+  "utah": {
+    "team_fouls_per_game": 16.2,
+    "possessions_per_game": 68,
+    "assist_rate": 0.52,
+    "offensive_rebound_pct": 0.29,
+    "defensive_rebound_pct": 0.684,
+    "ft_rate": 0.234
+  },
+  "vanderbilt": {
+    "team_fouls_per_game": 19,
+    "possessions_per_game": 70.4,
+    "assist_rate": 0.56,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.685,
+    "ft_rate": 0.3
+  },
+  "villanova": {
+    "team_fouls_per_game": 16.2,
+    "possessions_per_game": 66.5,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.682,
+    "ft_rate": 0.213
+  },
+  "virginia": {
+    "team_fouls_per_game": 17.4,
+    "possessions_per_game": 66.4,
+    "assist_rate": 0.58,
+    "offensive_rebound_pct": 0.38,
+    "defensive_rebound_pct": 0.708,
+    "ft_rate": 0.235
+  },
+  "virginia-commonwealth": {
+    "team_fouls_per_game": 17.2,
+    "possessions_per_game": 69.2,
+    "assist_rate": 0.52,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.7,
+    "ft_rate": 0.309
+  },
+  "virginia-tech": {
+    "team_fouls_per_game": 17.1,
+    "possessions_per_game": 68,
+    "assist_rate": 0.52,
+    "offensive_rebound_pct": 0.32,
+    "defensive_rebound_pct": 0.674,
+    "ft_rate": 0.253
+  },
+  "wake-forest": {
+    "team_fouls_per_game": 18.5,
+    "possessions_per_game": 69.4,
+    "assist_rate": 0.54,
+    "offensive_rebound_pct": 0.3,
+    "defensive_rebound_pct": 0.67,
+    "ft_rate": 0.273
+  },
+  "washington": {
+    "team_fouls_per_game": 16.9,
+    "possessions_per_game": 68,
+    "assist_rate": 0.49,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.715,
+    "ft_rate": 0.23
+  },
+  "west-virginia": {
+    "team_fouls_per_game": 15.4,
+    "possessions_per_game": 64.1,
+    "assist_rate": 0.52,
+    "offensive_rebound_pct": 0.31,
+    "defensive_rebound_pct": 0.71,
+    "ft_rate": 0.24
+  },
+  "wichita-state": {
+    "team_fouls_per_game": 17.3,
+    "possessions_per_game": 67.7,
+    "assist_rate": 0.42,
+    "offensive_rebound_pct": 0.39,
+    "defensive_rebound_pct": 0.712,
+    "ft_rate": 0.249
+  },
+  "wisconsin": {
+    "team_fouls_per_game": 17,
+    "possessions_per_game": 69,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.29,
+    "defensive_rebound_pct": 0.718,
+    "ft_rate": 0.248
+  },
+  "wyoming": {
+    "team_fouls_per_game": 20.9,
+    "possessions_per_game": 67.8,
+    "assist_rate": 0.53,
+    "offensive_rebound_pct": 0.35,
+    "defensive_rebound_pct": 0.721,
+    "ft_rate": 0.263
+  },
+  "xavier": {
+    "team_fouls_per_game": 17.5,
+    "possessions_per_game": 71.2,
+    "assist_rate": 0.62,
+    "offensive_rebound_pct": 0.27,
+    "defensive_rebound_pct": 0.705,
+    "ft_rate": 0.205
+  },
+  "yale": {
+    "team_fouls_per_game": 15.6,
+    "possessions_per_game": 66,
+    "assist_rate": 0.57,
+    "offensive_rebound_pct": 0.34,
+    "defensive_rebound_pct": 0.709,
+    "ft_rate": 0.255
+  }
+}
