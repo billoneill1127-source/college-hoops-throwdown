@@ -274,8 +274,7 @@ header { background: var(--primary); color: #fff; padding: 0 28px; position: sti
   .home-hero-title { font-size: 2rem; }
 }
 </style>
-<script src="data/teams-data.js"></script>
-<script>window.DATA = window.TEAMS;</script>
+<script src="era_loader.js"></script>
 <script src="tournament.js"></script>
 <script src="tournament_bracket.js"></script>
 </head>
@@ -2722,17 +2721,13 @@ function initApp() {
   })();
 }
 
-fetch('data/data.json')
-  .then(r => r.json())
-  .then(data => {
-    window.TEAMS       = data.teams       || [];
-    window.CONFERENCES = data.conferences || [];
-    initApp();
-  })
+window.loadEraData()
+  .then(() => initApp())
   .catch(err => {
-    console.warn('Failed to load data.json:', err);
+    console.warn('Failed to load era data:', err);
     window.TEAMS       = window.TEAMS || [];
     window.CONFERENCES = window.CONFERENCES || [];
+    window.DATA        = window.TEAMS;
     initApp();
   });
 </script>

@@ -185,7 +185,7 @@ header { background: var(--primary); color: #fff; padding: 0 20px; position: sti
 }
   </style>
   <script src="store.js"></script>
-  <script src="data/teams-data.js"></script>
+  <script src="era_loader.js"></script>
   <script src="boxscore.js"></script>
   <script src="strategy.js"></script>
   <script src="game_engine_sim.js"></script>
@@ -300,12 +300,13 @@ function showScreen(id) {
 
 // ── Data load ─────────────────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', function () {
-  if (!window.TEAMS || !window.CONFERENCES) {
-    document.body.innerHTML =
-      '<div style="padding:60px;text-align:center;color:#b91c1c">Failed to load data: teams-data.js not found</div>';
-    return;
-  }
-  init();
+  window.loadEraData()
+    .then(() => init())
+    .catch(err => {
+      console.warn('Failed to load era data:', err);
+      document.body.innerHTML =
+        '<div style="padding:60px;text-align:center;color:#b91c1c">Failed to load team data</div>';
+    });
 });
 
 // ── Init ──────────────────────────────────────────────────────────────────────

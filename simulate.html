@@ -59,7 +59,7 @@ tr.totals td { font-weight: bold; border-top: 2px solid #30363d; color: #f0f6fc;
 </div>
 <div id="output"></div>
 
-<script src="data/teams-data.js"></script>
+<script src="era_loader.js"></script>
 <script src="strategy.js"></script>
 <script src="game_engine_sim.js"></script>
 <script>
@@ -81,7 +81,7 @@ function initDropdowns() {
   });
   if (allTeams.length > 1) away.selectedIndex = 1;
 }
-initDropdowns();
+window.loadEraData().then(() => initDropdowns());
 
 function teamTotals(team) {
   const t = { pts:0,reb:0,ast:0,stl:0,blk:0,tov:0,fga:0,fgm:0,tpa:0,tpm:0,fta:0,ftm:0,pf:0 };
