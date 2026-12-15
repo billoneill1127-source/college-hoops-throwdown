@@ -76,7 +76,7 @@ header { background: var(--primary); color: #fff; padding: 0 28px; position: sti
 <header>
   <a class="back-btn" href="index.html">&#8592; Back</a>
   <div class="header-brand">
-    <div class="header-sub">2025–26 Season &nbsp;·&nbsp; v3.4</div>
+    <div class="header-sub">2025–26 Season &nbsp;·&nbsp; v4.0</div>
     <div class="header-logo">College Hoops <span>Throwdown</span></div>
   </div>
 </header>
@@ -190,6 +190,17 @@ header { background: var(--primary); color: #fff; padding: 0 28px; position: sti
       <li>In Coaching Mode, your play call gives a designated player a better chance at a shot — use it to get the ball to your hot hand</li>
       <li>Player stats shown during timeouts reflect the current game — use them to decide who needs a rest</li>
     </ul>
+  </div>
+
+  <!-- ── Section 5: Release Notes ── -->
+  <div class="section-card">
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <div class="section-title">What's New in v4.0</div>
+    </div>
+    <p><strong>Multi-Era Support</strong> — The game now supports multiple seasons of team data. Use the era dropdown on the home screen to switch between available eras (e.g. 2025–26, 2026–27). Each era has its own rosters, ratings, and stats.</p>
+    <p><strong>Era Switching</strong> — Changing eras will delete your current season, tournament, and game progress. A confirmation dialog warns you before anything is deleted. Custom announcement templates are preserved across switches.</p>
+    <p><strong>Under the Hood</strong> — All four game pages now load data through a new async era loader (era_loader.js) rather than directly from static files. Era selection is stored in your browser and remembered across sessions.</p>
   </div>
 
 </div>

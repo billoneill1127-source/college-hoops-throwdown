@@ -273,6 +273,52 @@ header { background: var(--primary); color: #fff; padding: 0 28px; position: sti
   .strategy-grid { grid-template-columns: 1fr; }
   .home-hero-title { font-size: 2rem; }
 }
+.era-select {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 24px 4px 10px;
+  font: inherit;
+  font-size: .8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path d='M0 0l5 6 5-6z' fill='%23888'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  margin-top: 8px;
+}
+.era-select:hover {
+  border-color: var(--text-muted);
+}
+.era-select:focus {
+  outline: 2px solid var(--accent, #4a90e2);
+  outline-offset: 1px;
+}
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.btn-secondary:hover { border-color: var(--text-muted); }
+.btn-danger {
+  background: #c33;
+  border: 1px solid #c33;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: .9rem;
+  cursor: pointer;
+}
+.btn-danger:hover { background: #a22; border-color: #a22; }
+.era-switch-card { max-width: 480px; }
 </style>
 <script src="era_loader.js"></script>
 <script src="tournament.js"></script>
@@ -283,7 +329,7 @@ header { background: var(--primary); color: #fff; padding: 0 28px; position: sti
 <header>
   <button class="back-btn" id="backBtn" style="display:none" onclick="handleBack()">&#8592; Back</button>
   <div class="header-brand">
-    <div class="header-sub">2025–26 Season &nbsp;·&nbsp; v3.4</div>
+    <div class="header-sub"><span id="headerEraLabel">2025–26 Season</span> &nbsp;·&nbsp; v4.0</div>
     <div class="header-logo">College Hoops <span>Throwdown</span></div>
   </div>
 </header>
@@ -299,11 +345,29 @@ header { background: var(--primary); color: #fff; padding: 0 28px; position: sti
   </div>
 </div>
 
+<!-- Era Switch Confirmation Modal -->
+<div id="eraSwitchModal" class="modal-overlay" style="display:none" onclick="closeEraSwitchModal(event)">
+  <div class="modal-card era-switch-card" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <div class="modal-title">Switch era — this will delete saved progress</div>
+      <button class="modal-close" onclick="closeEraSwitchModal()">&#10005;</button>
+    </div>
+    <div class="modal-body" style="padding:16px 20px">
+      <p id="eraSwitchMessage" style="margin-top:0"></p>
+      <p style="color:var(--text-muted); font-size:.85rem;">This cannot be undone.</p>
+      <div style="display:flex; gap:10px; justify-content:flex-end; margin-top:16px;">
+        <button id="eraSwitchCancelBtn" class="btn-secondary">Cancel</button>
+        <button id="eraSwitchConfirmBtn" class="btn-danger">Switch and delete</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- ── HOME ── -->
 <div id="screenHome" class="screen active">
   <div class="home-hero">
     <div class="home-hero-title">College Hoops<br><span>Throwdown</span></div>
-    <div class="home-hero-sub">2025–26 Season</div>
+    <select id="eraSelect" class="home-hero-sub era-select"></select>
   </div>
   <div class="home-menu">
     <button class="home-btn primary" onclick="startSetupFlow()">
@@ -343,6 +407,9 @@ header { background: var(--primary); color: #fff; padding: 0 28px; position: sti
     <p>Inspired by THE ULTIMATE COLLEGE BASKETBALL GAME (1984)</p>
 
     <h3 style="margin-top:1.2em">Version History</h3>
+
+    <p><strong>v4.0</strong><br>
+    Multi-era support. Team data is now loaded from era-scoped folders (data/eras/{era}/data.json) via a new era_loader.js module. Era resolution checks localStorage, then data/current.json, with a hardcoded fallback. The home screen subtitle is now an era-selection dropdown driven by available eras. Switching eras shows a confirmation modal that warns about data loss, then clears all season, tournament, and game progress from localStorage and sessionStorage before reloading with the new era active. The 2025-26 season data is archived as the first era, and a 2026-27 era is seeded as an identical copy. All four HTML pages (index, season, stats, simulate) load data through the async era_loader rather than directly from data/teams-data.js or data/data.json.</p>
 
     <p><strong>v3.4</strong><br>
     Announcement panel redesigned for light background (#e8ecf0). All play-by-play event colors updated for readability on light backgrounds. Team-colored events (makes, dunks, rebounds, steals, turnovers, fouls, free throws) now use each team's actual primary color via inline style rather than fixed CSS classes. P1 team color picker added to lineup selection screen — choose between your team's primary and secondary colors before the game. Secondary colors added to all 113 teams in data pipeline (team_colors.json → migrate.js → data.json). And-one miss narration now fires before the rebound rather than after. Tie-after-lead situation commentary now correctly names the team that scored the tying basket.</p>
@@ -2721,13 +2788,116 @@ function initApp() {
   })();
 }
 
+// ============================================================
+//  Era selector — dropdown + delete-on-switch confirmation
+// ============================================================
+
+function populateEraSelector() {
+  const select = document.getElementById('eraSelect');
+  const headerLabel = document.getElementById('headerEraLabel');
+  if (!select || !window.ERA_AVAILABLE) return;
+
+  select.innerHTML = '';
+  window.ERA_AVAILABLE.forEach(era => {
+    const opt = document.createElement('option');
+    opt.value = era;
+    opt.textContent = era + ' Season';
+    if (era === window.ERA) opt.selected = true;
+    select.appendChild(opt);
+  });
+  // Remember the current value so we can snap back on cancel
+  select.dataset.previousValue = window.ERA;
+
+  if (headerLabel) {
+    headerLabel.textContent = window.ERA + ' Season';
+  }
+
+  select.addEventListener('change', onEraSelectChange);
+}
+
+function onEraSelectChange(e) {
+  const newEra = e.target.value;
+  const prevEra = e.target.dataset.previousValue;
+  if (newEra === prevEra) return;
+
+  const messageEl = document.getElementById('eraSwitchMessage');
+  messageEl.textContent =
+    'Switching from ' + prevEra + ' to ' + newEra +
+    ' will permanently delete your current game, season, and tournament progress.';
+
+  // Wire up the confirm/cancel buttons for THIS switch
+  const confirmBtn = document.getElementById('eraSwitchConfirmBtn');
+  const cancelBtn = document.getElementById('eraSwitchCancelBtn');
+
+  const cleanup = () => {
+    confirmBtn.onclick = null;
+    cancelBtn.onclick = null;
+  };
+
+  confirmBtn.onclick = () => {
+    cleanup();
+    performEraSwitch(newEra);
+  };
+  cancelBtn.onclick = () => {
+    cleanup();
+    closeEraSwitchModal();
+    // Snap dropdown back to previous value
+    e.target.value = prevEra;
+  };
+
+  document.getElementById('eraSwitchModal').style.display = 'flex';
+}
+
+function closeEraSwitchModal(e) {
+  if (e && e.target !== document.getElementById('eraSwitchModal')) return;
+  const modal = document.getElementById('eraSwitchModal');
+  modal.style.display = 'none';
+  // Snap dropdown back on backdrop click or X button
+  const select = document.getElementById('eraSelect');
+  if (select && select.dataset.previousValue) {
+    select.value = select.dataset.previousValue;
+  }
+}
+
+function performEraSwitch(newEra) {
+  // Wipe everything in localStorage EXCEPT settings:activeEra and cht_announcements
+  const KEEP = new Set(['settings:activeEra', 'cht_announcements']);
+  const keysToRemove = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (k && !KEEP.has(k)) keysToRemove.push(k);
+  }
+  keysToRemove.forEach(k => localStorage.removeItem(k));
+
+  // Wipe tournament handoff keys in sessionStorage
+  const SESSION_KEYS = [
+    'tournament_return',
+    'tournament_game_id',
+    'tournament_home_score',
+    'tournament_away_score',
+    'season_tournament',
+    'season_tournament_p1',
+    'season_tournament_season_id',
+    'resume_season_tournament'
+  ];
+  SESSION_KEYS.forEach(k => sessionStorage.removeItem(k));
+
+  // Set the new era, then reload
+  localStorage.setItem('settings:activeEra', newEra);
+  location.reload();
+}
+
 window.loadEraData()
-  .then(() => initApp())
+  .then(() => {
+    populateEraSelector();
+    initApp();
+  })
   .catch(err => {
     console.warn('Failed to load era data:', err);
     window.TEAMS       = window.TEAMS || [];
     window.CONFERENCES = window.CONFERENCES || [];
     window.DATA        = window.TEAMS;
+    populateEraSelector();
     initApp();
   });
 </script>
