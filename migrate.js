@@ -16,11 +16,40 @@
 const fs   = require('fs');
 const path = require('path');
 
+// ── Era resolution ────────────────────────────────────────────────────────────
+const DEFAULT_ERA = '2026-27';
+
+function parseEraFromArgs() {
+  const args = process.argv.slice(2);
+  const idx = args.findIndex(a => a === '--era' || a === '-e');
+  if (idx >= 0 && args[idx + 1]) return args[idx + 1];
+  const eq = args.find(a => a.startsWith('--era='));
+  if (eq) return eq.split('=')[1];
+  return DEFAULT_ERA;
+}
+
+const ERA = parseEraFromArgs();
+
 // ── Paths ─────────────────────────────────────────────────────────────────────
 const ROOT          = __dirname;
 const TEAM_DATA_DIR = path.join(ROOT, 'import', 'team-data');
 const IMPORT_DIR    = path.join(ROOT, 'import');
-const DATA_OUT_DIR  = path.join(ROOT, 'data');
+const DATA_OUT_DIR  = path.join(ROOT, 'data', 'eras', ERA);
+
+if (!fs.existsSync(DATA_OUT_DIR)) {
+  console.error(`ERROR: Era folder does not exist: ${DATA_OUT_DIR}`);
+  console.error(`Available eras:`);
+  const erasRoot = path.join(ROOT, 'data', 'eras');
+  if (fs.existsSync(erasRoot)) {
+    fs.readdirSync(erasRoot).forEach(e => console.error(`  ${e}`));
+  } else {
+    console.error(`  (none — data/eras/ does not exist)`);
+  }
+  process.exit(1);
+}
+
+console.log(`Target era: ${ERA}`);
+console.log(`Output dir: ${DATA_OUT_DIR}\n`);
 
 // Auto-discover all *_teams.json config files in the import directory.
 // Adding a new conference config (e.g. independent_teams.json) is automatically
@@ -302,7 +331,7 @@ const today = new Date().toISOString().slice(0, 10);
 const v2Data = {
   meta: {
     version:   '2.0',
-    season:    '2025-26',
+    season:    ERA,
     generated: today,
   },
   conferences: conferencesOut,
@@ -427,12 +456,12 @@ if (missingTD.length === 0) {
 
 console.log('\nOUTPUT FILES WRITTEN');
 console.log(hr2);
-console.log(`  data/data.json       v2 combined file (meta + ${conferencesOut.length} conferences + ${teamsOut.length} teams)`);
-console.log(`  data/teams.json      ${teamsOut.length} teams with embedded players`);
-console.log(`  data/conferences.json  ${conferencesOut.length} conferences (lookup table)`);
-console.log(`  data/players.json    ${playersFlat.length} players (flat, diagnostics)`);
-console.log(`  data/teams-data.js   sync script: window.TEAMS (${teamsOut.length}) + window.CONFERENCES (${conferencesOut.length})`);
-console.log(`\n  net_rating: set manually via set_ratings.py — stored in data/ratings.json`);
+console.log(`  data/eras/${ERA}/data.json       v2 combined file (meta + ${conferencesOut.length} conferences + ${teamsOut.length} teams)`);
+console.log(`  data/eras/${ERA}/teams.json      ${teamsOut.length} teams with embedded players`);
+console.log(`  data/eras/${ERA}/conferences.json  ${conferencesOut.length} conferences (lookup table)`);
+console.log(`  data/eras/${ERA}/players.json    ${playersFlat.length} players (flat, diagnostics)`);
+console.log(`  data/eras/${ERA}/teams-data.js   sync script: window.TEAMS (${teamsOut.length}) + window.CONFERENCES (${conferencesOut.length})`);
+console.log(`\n  net_rating: set manually via set_ratings.py — stored in data/eras/${ERA}/ratings.json`);
 
 console.log('\n' + hr);
 console.log('Migration complete.');

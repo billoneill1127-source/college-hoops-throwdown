@@ -20,9 +20,31 @@ const fs   = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
 
+// ── Era resolution ────────────────────────────────────────────────────────────
+const DEFAULT_ERA = '2026-27';
+
+function parseEraFromArgs() {
+  const args = process.argv.slice(2);
+  const idx = args.findIndex(a => a === '--era' || a === '-e');
+  if (idx >= 0 && args[idx + 1]) return args[idx + 1];
+  const eq = args.find(a => a.startsWith('--era='));
+  if (eq) return eq.split('=')[1];
+  return DEFAULT_ERA;
+}
+
+const ERA = parseEraFromArgs();
+
 const IMPORT_DIR    = path.join(__dirname, 'import');
-const DATA_OUT_DIR  = path.join(__dirname, 'data');
+const DATA_OUT_DIR  = path.join(__dirname, 'data', 'eras', ERA);
 const OUT_FILE      = path.join(DATA_OUT_DIR, 'team_stats.json');
+
+if (!fs.existsSync(DATA_OUT_DIR)) {
+  console.error(`ERROR: Era folder does not exist: ${DATA_OUT_DIR}`);
+  process.exit(1);
+}
+
+console.log(`Target era: ${ERA}`);
+console.log(`Writing team_stats to: ${DATA_OUT_DIR}\n`);
 
 const INPUT_FILES = [
   { file: 'stats_basic.json',    label: 'Basic (team_fouls_per_game)' },
@@ -79,7 +101,7 @@ const sorted   = Object.fromEntries(Object.entries(merged).sort(([a], [b]) => a.
 const jsonStr  = JSON.stringify(sorted, null, 2);
 fs.writeFileSync(OUT_FILE, jsonStr, 'utf8');
 
-console.log(`\nWrote data/team_stats.json — ${Object.keys(sorted).length} teams, ${jsonStr.length} chars`);
+console.log(`\nWrote data/eras/${ERA}/team_stats.json — ${Object.keys(sorted).length} teams, ${jsonStr.length} chars`);
 
 // ── Spot-check a sample entry ─────────────────────────────────────────────────
 const sampleKey = Object.keys(sorted)[0];
@@ -105,10 +127,10 @@ for (const field of STAT_FIELDS) {
 // ── Re-run migrate.js ─────────────────────────────────────────────────────────
 console.log('\nRunning migrate.js...\n');
 try {
-  execSync('node migrate.js', { stdio: 'inherit', cwd: __dirname });
+  execSync(`node migrate.js --era ${ERA}`, { stdio: 'inherit', cwd: __dirname });
 } catch (e) {
-  console.error('\n[ERROR] migrate.js failed — data/data.json may be stale.');
+  console.error(`\n[ERROR] migrate.js failed — data/eras/${ERA}/ may be stale.`);
   process.exit(1);
 }
 
-console.log('\nDone. data/data.json and data/teams-data.js are up to date.');
+console.log(`\nDone. data/eras/${ERA}/ is up to date.`);

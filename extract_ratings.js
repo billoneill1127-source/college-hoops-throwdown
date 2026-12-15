@@ -3,8 +3,10 @@
 // 2. Open DevTools console (F12)
 // 3. Paste this entire script and press Enter
 // 4. JSON will be copied to your clipboard (or a text box appears if clipboard is blocked)
-// 5. Paste into: data/ratings.json  (overwrite the entire file)
-// 6. Run  node migrate.js  to regenerate data files with the new ratings
+// 5. Paste into: data/eras/{era}/ratings.json
+//    where {era} is the season you're updating (e.g. 2026-27).
+//    Overwrite the entire file.
+// 6. Run  node migrate.js --era {era}  to regenerate data files.
 
 (async function () {
 
@@ -146,7 +148,7 @@ const jsonStr = JSON.stringify(sorted, null, 2);
 const matched = OUR_TEAMS.length - unmatched.length;
 const summary = `Done! ${matched} of ${OUR_TEAMS.length} teams matched.`
   + (unmatched.length ? `\n\nNo match found for:\n  ${unmatched.join(', ')}\nAdd these manually to data/ratings.json.` : '')
-  + `\n\nPaste into: data/ratings.json`;
+  + `\n\nPaste into: data/eras/{era}/ratings.json (e.g. data/eras/2026-27/ratings.json)`;
 
 // ── Copy to clipboard or show textarea (same pattern as extract_team.js) ──────
 try {

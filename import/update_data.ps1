@@ -1,3 +1,7 @@
+param(
+    [string]$Era = '2026-27'
+)
+
 # update_data.ps1
 #
 # Merges all *_output.json files in this folder into data.json,
@@ -103,7 +107,7 @@ $migratePath = Join-Path $root "migrate.js"
 if (Test-Path $migratePath) {
     Write-Host ""
     Write-Host "-----------------------------------------" -ForegroundColor DarkGray
-    Write-Host "Running migrate.js to update data/data.json..." -ForegroundColor Cyan
-    node $migratePath 2>&1 | Select-String -Pattern "Joined|Independent|UNMATCHED|complete" | ForEach-Object { Write-Host "  $_" }
+    Write-Host "Running migrate.js to update data/eras/$Era/..." -ForegroundColor Cyan
+    node $migratePath --era $Era 2>&1 | Select-String -Pattern "Target era|Joined|Independent|UNMATCHED|complete" | ForEach-Object { Write-Host "  $_" }
     Write-Host "migrate.js complete" -ForegroundColor Green
 }
