@@ -202,20 +202,31 @@ The active era is resolved by `era_loader.js` using this order:
 
 `data/current.json` also lists `availableEras` for UI use.
 
-### Loader script status
+### Loader script status (as of Phase B.3)
 
-Loader scripts (in project root and `import/`) have NOT been
-updated for era-awareness. They still read from and write to
-`data/data.json`. To promote loader output to an era, manually
-copy:
+The following loader scripts are era-aware:
 
-    cp data/data.json data/eras/{targetEra}/data.json
+    migrate.js              --era flag, default 2026-27
+    apply_team_stats.js     --era flag, default 2026-27
+    import/update_data.ps1  -Era parameter, default 2026-27
 
-`data/data.json` is now a staging file with no other purpose.
-The game does not read it.
+All three write their outputs to data/eras/{era}/ and (where
+applicable) pass --era through when invoking downstream scripts.
 
-### TODO: Phase B.4
+Sidecar inputs (team_colors.json, ratings.json, team_stats.json)
+are read from data/eras/{era}/.
 
-Update loader scripts to take an era parameter and write
-directly to `data/eras/{era}/data.json`. Until then, the
-manual-copy bridge above is the workflow.
+The browser-console extract scripts (extract_basic_stats.js,
+extract_advanced_stats.js, extract_adv_opp_stats.js) write to
+import/ scratch space and are era-blind. extract_ratings.js is
+also a browser-console tool; its instructional comments point
+to data/eras/{era}/ratings.json as the paste destination.
+
+To build a different era:
+
+    node migrate.js --era 2025-26
+    node apply_team_stats.js --era 2025-26
+    powershell -ExecutionPolicy Bypass -File import\update_data.ps1 -Era 2025-26
+
+The manual `cp data/data.json data/eras/{era}/data.json`
+bridge is retired.
